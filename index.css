@@ -1,0 +1,10 @@
+body {
+background-color: rgb(255, 0, 162);
+text-align: center;
+}
+.first_img {
+    width: 300px;
+    background-color: aqua;
+    padding: 4%;
+    border: 10px dashed black 
+}
